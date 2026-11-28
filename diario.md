@@ -13,5 +13,7 @@
 Difficoltà: rm senza -r sulle cartelle, 00-test al posto di 00_test.
 ## Giorno 3, terza esercitazione
 -28/11 G3: nano {nome cartella/nome file} aprire un file con nano, Ctrl+O salvare, Ctrl+X uscire, cat, les (q per uscire), head -n (numero delle righe che si vogliono visualizzare), tail -n (numero delle ultime righe che si vogliono visualizzare).
-## Giorno 3, terza esercitazione
--28/11 G4: grep -r (parola scritta dentro un file) cerca quella parola dentro un file, find -name (nome file), cerca tutti percorsi in cui è presente quel file. dopo aver sbagliato a scrivere controlDict, ho usato il comando mv controlDir controlDict, al termine di questa operazione esiste solo controlDir con il contenuto di controlDict.
+## Giorno 4, quarta esercitazione
+-28/11 G4: grep -r (parola scritta dentro un file) cerca quella parola dentro un file, find -name (nome file), cerca tutti percorsi in cui è presente quel file. dopo aver sbagliato a scrivere controlDict, ho usato il comando mv controlDir controlDict, al termine di questa operazione esiste solo controlDir con il contenuto di controlDict
+## Giorno 5, quinta esercitazione
+-28/11 G5: echo "qualcosa" > (nome file.estensione) scrive questo contenuto nella prima riga disponibile, >> scrive nell'ultima riga disponibile, se scrivo > in un file che contiene qualcosa viene sovrascritto tutto, | legge l'output di un comando e lo passa a quello successivo (cat system/controlDict | grep endTime ) cat visualizza il contenuto di controlDict, grep ricerca endTime all'interno dello stesso, & esegue un comando in sottofondo, tail -n 5 scrive le ultime 5 righe, tail -f mostra l'ultima riga aggiornandosi, Ctrl+C per uscire dal tail.
