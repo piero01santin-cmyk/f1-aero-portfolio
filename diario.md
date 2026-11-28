@@ -8,3 +8,6 @@
 -la tilde indica la cartella home
 -il punto indica la cartella in cui sono
 -i due punti indicano la cartella che la contiene
+## Giorno 2, seconda esercitazione
+- 28/11 G2: mkdir -p, touch, cp -r, mv, rm -r. 
+Difficoltà: rm senza -r sulle cartelle, 00-test al posto di 00_test.
