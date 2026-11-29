@@ -19,3 +19,10 @@ Difficoltà: rm senza -r sulle cartelle, 00-test al posto di 00_test.
 -28/11 G5: echo "qualcosa" > (nome file.estensione) scrive questo contenuto nella prima riga disponibile, >> scrive nell'ultima riga disponibile, se scrivo > in un file che contiene qualcosa viene sovrascritto tutto, | legge l'output di un comando e lo passa a quello successivo (cat system/controlDict | grep endTime ) cat visualizza il contenuto di controlDict, grep ricerca endTime all'interno dello stesso, & esegue un comando in sottofondo, tail -n 5 scrive le ultime 5 righe, tail -f mostra l'ultima riga aggiornandosi, Ctrl+C per uscire dal tail.
 ## Giorno 6, sesta esercitazione
 - 28/11 G6: Tab, freccia su, history, Ctrl+R, --help, man (/ cerca, q esce), code
+## Giorno 7, checkpoint
+grep = COSA cerco, DOVE → grep -r endTime checkpoint
+find = DOVE cerco, COME riconosco il file → find checkpoint -name controlDict
+grep guarda dentro i file, find guarda i nomi (o la dimensione, come in Bandit).
+quindi quando chiede di cercare un qualcosa dentro un file si usa grep (-r serve a vedere dentro tutto), find cerca il nome del file, ls -R fa vedere tutto il percorso, quindi scrivo ls -R (nome directory in cima) e mi fa vedere tutte le cartelle al di sotto.
+RICORDARE il comando per openFoam si scrive con lo spazio senza gli =, es endTime 1200;.
+## Giorno 8, rifare checkpoint
