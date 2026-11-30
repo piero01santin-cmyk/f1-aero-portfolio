@@ -27,3 +27,11 @@ quindi quando chiede di cercare un qualcosa dentro un file si usa grep (-r serve
 RICORDARE il comando per openFoam si scrive con lo spazio senza gli =, es endTime 1200;.
 ## Giorno 8, rifare checkpoint
 - 30/11 checkpoint 2: 4/5 in 5 min. Da fissare: find DOVE -name NOME.
+## 30/11/2026 - Settimana 1, giorno 1
+- Creata la struttura del repo da terminale: cases, templates, scripts, docs
+- Creato il caso modello templates/base (0, constant, system/controlDict)
+- Scritto scripts/newcase.sh: copia il modello in cases/NOME
+- Aggiunti due controlli: nome mancante, caso già esistente
+- Errori fatti: blocco if sopra NOME=$1 (bash legge dall'alto in basso),
+  -d "$NOME" invece di -d "cases/$NOME", find senza -name
+- Imparato: variabili e $1, virgolette "$NOME", if/fi, -z, -d, exit 1, chmod +x, .gitkeep
