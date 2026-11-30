@@ -26,3 +26,4 @@ grep guarda dentro i file, find guarda i nomi (o la dimensione, come in Bandit).
 quindi quando chiede di cercare un qualcosa dentro un file si usa grep (-r serve a vedere dentro tutto), find cerca il nome del file, ls -R fa vedere tutto il percorso, quindi scrivo ls -R (nome directory in cima) e mi fa vedere tutte le cartelle al di sotto.
 RICORDARE il comando per openFoam si scrive con lo spazio senza gli =, es endTime 1200;.
 ## Giorno 8, rifare checkpoint
+- 30/11 checkpoint 2: 4/5 in 5 min. Da fissare: find DOVE -name NOME.
